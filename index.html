@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glebe Barber Shop · Independent Barbershop at 738 Bank Street, Ottawa</title>
+<meta name="description" content="Glebe Barber Shop is an independent barbershop in The Glebe, Ottawa, at 738 Bank Street. Haircut $30, Buzz Cut $25, Head Shave $45, Beard Trim $15.60. Rated 4.8 stars from 483 Google reviews. Call (613) 406-0705.">
+<meta name="theme-color" content="#14201b">
+<meta property="og:title" content="Glebe Barber Shop · 738 Bank Street, Ottawa">
+<meta property="og:description" content="Independent barbershop in The Glebe, Ottawa. 4.8 stars from 483 Google reviews. Call (613) 406-0705.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314201b'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-style='italic' text-anchor='middle' fill='%23c9a46a'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BarberShop",
+  "name": "Glebe Barber Shop",
+  "telephone": "+1-613-406-0705",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "738 Bank Street",
+    "addressLocality": "Ottawa",
+    "addressRegion": "ON",
+    "addressCountry": "CA"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "483",
+    "bestRating": "5"
+  },
+  "makesOffer": [
+    {"@type": "Offer", "name": "Haircut", "price": "30.00", "priceCurrency": "CAD"},
+    {"@type": "Offer", "name": "Buzz Cut", "price": "25.00", "priceCurrency": "CAD"},
+    {"@type": "Offer", "name": "Head Shave", "price": "45.00", "priceCurrency": "CAD"},
+    {"@type": "Offer", "name": "Beard Trim", "price": "15.60", "priceCurrency": "CAD"}
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#14201b;
+  --ink-2:#1c2b25;
+  --ink-3:#26382f;
+  --paper:#f4efe6;
+  --paper-2:#ebe4d6;
+  --brass:#c9a46a;
+  --brass-2:#e0c393;
+  --oxblood:#7a2e2a;
+  --muted:#6d726c;
+  --line:rgba(20,32,27,.14);
+  --line-light:rgba(244,239,230,.16);
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --wrap:min(1180px,100% - 2.5rem);
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+svg{display:block}
+.wrap{width:var(--wrap);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:1rem;top:-3rem;background:var(--brass);color:var(--ink);padding:.6rem 1rem;border-radius:6px;z-index:100;font-weight:600;text-decoration:none}
+.skip:focus{top:1rem}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:4px}
+
+/* Grain overlay, pure SVG */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.05;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* Eyebrow + type */
+.eyebrow{font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;display:inline-flex;align-items:center;gap:.75rem}
+.eyebrow::before{content:"";width:1.75rem;height:1px;background:currentColor;opacity:.6}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.02em;font-variation-settings:"opsz" 144}
+h2{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.02}
+h2 em,h1 em{font-style:italic;font-weight:300;color:var(--brass)}
+.lede{font-size:clamp(1.02rem,1.6vw,1.15rem);color:var(--muted);max-width:38ch}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:.7rem;font-family:var(--sans);font-weight:600;font-size:.95rem;letter-spacing:.01em;text-decoration:none;padding:1rem 1.5rem;border-radius:999px;transition:transform .35s var(--ease),background-color .35s var(--ease),color .35s var(--ease),box-shadow .35s var(--ease);will-change:transform;min-height:48px}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-brass{background:var(--brass);color:var(--ink);box-shadow:0 10px 30px -12px rgba(201,164,106,.7)}
+.btn-brass:hover{background:var(--brass-2);transform:translateY(-2px)}
+.btn-ghost{border:1px solid currentColor;color:inherit}
+.btn-ghost:hover{background:var(--paper);color:var(--ink);transform:translateY(-2px)}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-ink:hover{background:var(--oxblood);transform:translateY(-2px)}
+
+/* Header */
+.site-header{position:fixed;inset:0 0 auto;z-index:50;transition:background-color .4s var(--ease),box-shadow .4s var(--ease),padding .4s var(--ease);padding:1.1rem 0;color:var(--paper)}
+.site-header.scrolled{background:rgba(20,32,27,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line-light);padding:.7rem 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+.brand-mark{width:40px;height:40px;flex:none}
+.brand-name{font-family:var(--serif);font-size:1.15rem;line-height:1;letter-spacing:-.01em}
+.brand-name small{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.26em;text-transform:uppercase;opacity:.65;margin-top:.3rem}
+.nav-links{display:none;gap:2rem;list-style:none;margin:0;padding:0;font-size:.85rem;font-weight:500;letter-spacing:.04em}
+.nav-links a{text-decoration:none;opacity:.8;position:relative;padding:.25rem 0;transition:opacity .3s}
+.nav-links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--brass);transition:right .4s var(--ease)}
+.nav-links a:hover{opacity:1}
+.nav-links a:hover::after{right:0}
+.nav-call{padding:.7rem 1.1rem;font-size:.85rem;min-height:44px}
+.nav-call span.long{display:none}
+@media (min-width:860px){.nav-links{display:flex}.nav-call span.long{display:inline}.nav-call span.short{display:none}}
+
+/* Hero */
+.hero{position:relative;background:var(--ink);color:var(--paper);overflow:hidden;min-height:100svh;display:flex;align-items:flex-end;padding:8rem 0 3rem}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(60% 50% at 85% 20%,rgba(201,164,106,.16),transparent 70%),
+  radial-gradient(50% 60% at 0% 100%,rgba(122,46,42,.28),transparent 70%);pointer-events:none}
+.hero-grid{position:relative;display:grid;gap:3rem;align-items:end}
+.hero h1{font-size:clamp(3rem,12vw,8.6rem);line-height:.92;letter-spacing:-.035em}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line > span{display:inline-block}
+.hero-meta{display:flex;flex-direction:column;gap:1.75rem}
+.hero .lede{color:rgba(244,239,230,.72)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.hero-art{position:absolute;right:-6rem;top:5rem;width:min(62vw,560px);opacity:.9;pointer-events:none}
+.hero-art .spin{transform-origin:50% 50%;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.rating-chip{display:inline-flex;align-items:center;gap:.9rem;padding:.65rem 1.1rem .65rem .75rem;border:1px solid var(--line-light);border-radius:999px;font-size:.85rem;width:fit-content;background:rgba(244,239,230,.04)}
+.rating-chip strong{font-family:var(--serif);font-size:1.35rem;font-weight:500;color:var(--brass-2)}
+.stars{display:flex;gap:2px}
+.stars svg{width:14px;height:14px}
+.hero-foot{position:relative;margin-top:3.5rem;padding-top:1.25rem;border-top:1px solid var(--line-light);display:flex;justify-content:space-between;gap:1rem;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(244,239,230,.55)}
+.scroll-cue{display:inline-flex;align-items:center;gap:.6rem}
+.scroll-cue i{display:block;width:1px;height:28px;background:linear-gradient(var(--brass),transparent);animation:cue 2.2s var(--ease) infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (min-width:860px){
+  .hero{padding-bottom:3.5rem}
+  .hero-grid{grid-template-columns:1.6fr 1fr;gap:4rem}
+  .hero-art{right:-4rem;top:6rem;width:min(46vw,620px)}
+}
+
+/* Marquee */
+.marquee{background:var(--brass);color:var(--ink);overflow:hidden;border-block:1px solid rgba(20,32,27,.2)}
+.marquee-track{display:flex;width:max-content;animation:marquee 40s linear infinite}
+.marquee-track span{font-family:var(--serif);font-style:italic;font-size:clamp(1.2rem,2.6vw,1.75rem);padding:.9rem 0;white-space:nowrap;display:flex;align-items:center}
+.marquee-track span::after{content:"";width:8px;height:8px;margin:0 2.25rem;background:var(--oxblood);transform:rotate(45deg);display:inline-block}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* Sections */
+section{position:relative}
+.section{padding:clamp(5rem,12vw,9rem) 0}
+.section-head{display:grid;gap:1.5rem;margin-bottom:clamp(3rem,6vw,5rem)}
+@media (min-width:860px){.section-head{grid-template-columns:1fr 1fr;align-items:end}}
+
+/* Intro / about */
+.intro{background:var(--paper)}
+.intro-grid{display:grid;gap:3rem}
+.intro-statement{font-family:var(--serif);font-size:clamp(1.6rem,3.8vw,2.9rem);line-height:1.18;letter-spacing:-.015em;font-weight:300}
+.intro-statement em{color:var(--oxblood);font-style:italic}
+.pillars{display:grid;gap:0;border-top:1px solid var(--line);margin-top:1rem}
+.pillar{display:grid;grid-template-columns:3rem 1fr;gap:1rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.pillar-num{font-family:var(--serif);font-style:italic;color:var(--brass);font-size:1.1rem}
+.pillar h3{font-size:1.35rem;margin-bottom:.3rem}
+.pillar p{margin:0;color:var(--muted);font-size:.95rem}
+@media (min-width:860px){.intro-grid{grid-template-columns:1.3fr 1fr;gap:6rem}}
+
+/* Prices */
+.prices{background:var(--ink);color:var(--paper);overflow:hidden}
+.prices .lede{color:rgba(244,239,230,.65)}
+.price-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line-light)}
+.price-item{position:relative;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:1rem;padding:clamp(1.4rem,3vw,2.2rem) 0;border-bottom:1px solid var(--line-light);isolation:isolate}
+.price-item::before{content:"";position:absolute;inset:0 -1.25rem;background:linear-gradient(90deg,rgba(201,164,106,.1),transparent 70%);opacity:0;transition:opacity .5s var(--ease);z-index:-1;border-radius:4px}
+.price-item:hover::before{opacity:1}
+.price-icon{width:clamp(44px,7vw,60px);height:clamp(44px,7vw,60px);border:1px solid var(--line-light);border-radius:50%;display:grid;place-items:center;color:var(--brass);transition:transform .6s var(--ease),border-color .4s}
+.price-icon svg{width:55%;height:55%}
+.price-item:hover .price-icon{transform:rotate(-12deg);border-color:var(--brass)}
+.price-name{font-family:var(--serif);font-size:clamp(1.6rem,4.6vw,3rem);line-height:1;letter-spacing:-.02em;display:flex;align-items:center;gap:1rem;min-width:0}
+.price-name .dots{flex:1;height:1px;background-image:linear-gradient(90deg,rgba(244,239,230,.35) 30%,transparent 0);background-size:8px 1px;min-width:1rem;display:none}
+@media (min-width:640px){.price-name .dots{display:block}}
+.price-amt{font-family:var(--serif);font-size:clamp(1.6rem,4.6vw,3rem);line-height:1;color:var(--brass-2);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
+.price-amt sup{font-size:.45em;vertical-align:.95em;margin-right:.08em;font-family:var(--sans);font-weight:500;color:var(--brass)}
+.price-amt .cents{font-size:.55em;vertical-align:.75em;margin-left:.04em}
+.price-note{margin-top:2rem;display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between;font-size:.9rem;color:rgba(244,239,230,.6)}
+.prices-art{position:absolute;left:-8rem;bottom:-8rem;width:420px;opacity:.06;pointer-events:none}
+
+/* Rating */
+.rating{background:var(--paper-2);overflow:hidden}
+.rating-grid{display:grid;gap:3rem;align-items:center}
+.big-score{font-family:var(--serif);font-weight:300;font-size:clamp(7rem,26vw,17rem);line-height:.8;letter-spacing:-.06em;color:var(--ink);display:flex;align-items:flex-start}
+.big-score span{font-size:.28em;letter-spacing:0;color:var(--oxblood);font-style:italic;margin-left:.3em;margin-top:.35em}
+.rating-stars{display:flex;gap:.4rem;margin:1.5rem 0 1rem}
+.rating-stars svg{width:clamp(22px,3.5vw,30px);height:clamp(22px,3.5vw,30px)}
+.rating-copy p{margin:0 0 1.5rem;color:var(--muted);max-width:40ch}
+.rating-copy .count{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.2rem);color:var(--ink);line-height:1.15;margin-bottom:1rem}
+.rating-copy .count strong{font-weight:500;color:var(--oxblood)}
+.meter{height:6px;background:rgba(20,32,27,.1);border-radius:6px;overflow:hidden;max-width:420px;margin-bottom:.6rem}
+.meter i{display:block;height:100%;width:96%;background:linear-gradient(90deg,var(--oxblood),var(--brass));border-radius:6px;transform-origin:left;transition:transform 1.6s var(--ease) .3s}
+.js .meter i{transform:scaleX(0)}
+.js .is-in .meter i{transform:scaleX(1)}
+.meter-label{display:flex;justify-content:space-between;max-width:420px;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+@media (min-width:860px){.rating-grid{grid-template-columns:1.1fr 1fr;gap:5rem}}
+
+/* Visit */
+.visit{background:var(--paper)}
+.visit-grid{display:grid;gap:2.5rem}
+.visit-card{background:var(--ink);color:var(--paper);border-radius:28px;padding:clamp(2rem,5vw,3.5rem);position:relative;overflow:hidden}
+.visit-card h3{font-size:clamp(2rem,5vw,3.2rem);line-height:1;margin:1.25rem 0 1rem}
+.visit-card address{font-style:normal;font-size:1.1rem;line-height:1.5;color:rgba(244,239,230,.75);margin-bottom:2rem}
+.visit-card .phone-big{display:block;font-family:var(--serif);font-size:clamp(1.8rem,6vw,3rem);color:var(--brass-2);text-decoration:none;letter-spacing:-.01em;margin-bottom:2rem;transition:color .3s;width:fit-content}
+.visit-card .phone-big:hover{color:var(--paper)}
+.visit-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.visit-card .btn-ghost:hover{background:var(--paper);color:var(--ink)}
+.map{border-radius:28px;overflow:hidden;background:var(--paper-2);border:1px solid var(--line);min-height:340px;position:relative}
+.map svg{width:100%;height:100%;position:absolute;inset:0}
+.map-label{position:absolute;left:1.25rem;bottom:1.25rem;right:1.25rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.pin-pulse{transform-origin:center;transform-box:fill-box;animation:pulse 2.6s var(--ease) infinite}
+@keyframes pulse{0%{transform:scale(.6);opacity:.7}100%{transform:scale(2.4);opacity:0}}
+@media (min-width:860px){.visit-grid{grid-template-columns:1fr 1.1fr;gap:2rem}.map{min-height:auto}}
+
+/* CTA band */
+.cta{background:var(--oxblood);color:var(--paper);text-align:center;overflow:hidden}
+.cta h2{font-size:clamp(2.6rem,9vw,6.5rem);line-height:.95;margin:1.5rem auto 2.5rem;max-width:14ch}
+.cta h2 em{color:var(--brass-2)}
+.cta .eyebrow{color:rgba(244,239,230,.75)}
+.cta-art{position:absolute;inset:auto 0 0;opacity:.12;pointer-events:none}
+
+/* Footer */
+.site-footer{background:var(--ink);color:rgba(244,239,230,.7);padding:4rem 0 calc(2rem + env(safe-area-inset-bottom));font-size:.9rem}
+.footer-grid{display:grid;gap:2.5rem;padding-bottom:3rem;border-bottom:1px solid var(--line-light)}
+.footer-grid h4{font-family:var(--sans);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);margin:0 0 1rem;font-weight:600}
+.footer-grid p{margin:0}
+.footer-grid a{text-decoration:none;transition:color .3s}
+.footer-grid a:hover{color:var(--paper)}
+.footer-brand{font-family:var(--serif);font-size:2rem;color:var(--paper);line-height:1}
+.footer-base{padding-top:1.75rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.8rem;color:rgba(244,239,230,.5)}
+@media (min-width:760px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+
+/* Mobile sticky call */
+.sticky-call{position:fixed;left:1rem;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom));z-index:60;justify-content:center;transform:translateY(160%);transition:transform .5s var(--ease);box-shadow:0 18px 40px -12px rgba(0,0,0,.5)}
+.sticky-call.show{transform:none}
+@media (min-width:860px){.sticky-call{display:none}}
+
+/* Reveal: content always visible without JS; animation is transform/opacity only */
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal.is-in{opacity:1;transform:none}
+.js .hero h1 .line > span{transform:translateY(105%);transition:transform 1.2s var(--ease);transition-delay:var(--d,0s)}
+.js .loaded .hero h1 .line > span,.js body.loaded .hero h1 .line > span{transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal,.js .hero h1 .line > span{opacity:1!important;transform:none!important}
+  .meter i{transform:none!important}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Reusable SVG symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 3.5h3.2l1.6 4-2 1.3a11 11 0 0 0 5.4 5.4l1.3-2 4 1.6V17a2.5 2.5 0 0 1-2.7 2.5A15.5 15.5 0 0 1 2.5 6.2 2.5 2.5 0 0 1 5 3.5Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="6" cy="6.5" r="3"/><circle cx="6" cy="17.5" r="3"/><path d="M8.4 8.2 20 18.5M8.4 15.8 20 5.5"/></g></symbol>
+    <symbol id="i-clipper" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M8 3.5h8v3H8z"/><path d="M8.5 6.5 7 20.5h10l-1.5-14"/><path d="M9.5 3.5V2M12 3.5V2M14.5 3.5V2"/><path d="M10 11h4M10 14h4"/></g></symbol>
+    <symbol id="i-razor" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M3.5 14.5 14 4l3 3L6.5 17.5z"/><path d="M6.5 17.5 4 20M14 4l2.5-1.5L21.5 7.5 20 10z"/></g></symbol>
+    <symbol id="i-comb" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 7.5h18v3.5H3z"/><path d="M5 11v6.5M8 11v6.5M11 11v6.5M14 11v6.5M17 11v6.5M20 11v4"/></g></symbol>
+    <symbol id="mark" viewBox="0 0 80 80">
+      <circle cx="40" cy="40" r="38" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <circle cx="40" cy="40" r="32" fill="none" stroke="currentColor" stroke-width=".75" opacity=".6"/>
+      <text x="40" y="51" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="32" fill="currentColor">G</text>
+      <path d="M22 58h36" stroke="currentColor" stroke-width=".75" opacity=".6"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Glebe Barber Shop, back to top">
+      <svg class="brand-mark" style="color:var(--brass)" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="brand-name">Glebe Barber Shop<small>The Glebe · Ottawa</small></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#shop">The Shop</a></li>
+        <li><a href="#prices">Prices</a></li>
+        <li><a href="#rating">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-brass nav-call" href="tel:+16134060705" aria-label="Call Glebe Barber Shop at (613) 406-0705">
+      <svg aria-hidden="true"><use href="#i-phone"/></svg>
+      <span class="long">(613) 406-0705</span><span class="short">Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <svg class="hero-art" viewBox="0 0 600 600" aria-hidden="true">
+      <defs>
+        <path id="ring" d="M300,300 m-230,0 a230,230 0 1,1 460,0 a230,230 0 1,1 -460,0"/>
+        <pattern id="stripe" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+          <rect width="40" height="40" fill="#14201b"/>
+          <rect width="13" height="40" fill="#7a2e2a"/>
+          <rect x="20" width="6" height="40" fill="#f4efe6" opacity=".85"/>
+        </pattern>
+        <linearGradient id="cap" x1="0" x2="1"><stop offset="0" stop-color="#8f7445"/><stop offset=".5" stop-color="#e0c393"/><stop offset="1" stop-color="#8f7445"/></linearGradient>
+        <linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".35" stop-color="#fff" stop-opacity=".18"/><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></linearGradient>
+        <clipPath id="tube"><rect x="262" y="150" width="76" height="300" rx="38"/></clipPath>
+      </defs>
+      <g class="spin">
+        <text font-family="Manrope, sans-serif" font-size="15" letter-spacing="9" fill="#c9a46a" opacity=".75">
+          <textPath href="#ring">GLEBE BARBER SHOP · 738 BANK STREET · OTTAWA · GLEBE BARBER SHOP · 738 BANK ST ·</textPath>
+        </text>
+      </g>
+      <circle cx="300" cy="300" r="200" fill="none" stroke="#c9a46a" stroke-opacity=".25"/>
+      <circle cx="300" cy="300" r="260" fill="none" stroke="#c9a46a" stroke-opacity=".12" stroke-dasharray="2 8"/>
+      <!-- Stylised pole -->
+      <g clip-path="url(#tube)">
+        <rect x="200" y="100" width="200" height="420" fill="url(#stripe)">
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="0 -48.8" dur="3.2s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="262" y="150" width="76" height="300" fill="url(#glass)"/>
+      </g>
+      <rect x="262" y="150" width="76" height="300" rx="38" fill="none" stroke="#c9a46a" stroke-opacity=".6"/>
+      <rect x="248" y="122" width="104" height="22" rx="6" fill="url(#cap)"/>
+      <circle cx="300" cy="108" r="18" fill="url(#cap)"/>
+      <rect x="248" y="456" width="104" height="22" rx="6" fill="url(#cap)"/>
+      <rect x="276" y="478" width="48" height="18" rx="4" fill="#8f7445"/>
+    </svg>
+
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow" style="color:var(--brass);margin:0 0 1.75rem">Independent barbershop · The Glebe</p>
+          <h1 id="hero-title">
+            <span class="line"><span style="--d:.05s">A proper</span></span>
+            <span class="line"><span style="--d:.18s">cut on</span></span>
+            <span class="line"><span style="--d:.31s"><em>Bank Street.</em></span></span>
+          </h1>
+        </div>
+        <div class="hero-meta reveal" style="--d:.5s">
+          <a class="rating-chip" href="#rating" style="text-decoration:none">
+            <strong>4.8</strong>
+            <span>
+              <span class="stars" style="color:var(--brass)" aria-hidden="true">
+                <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+              </span>
+              <span style="opacity:.7;font-size:.78rem">483 Google reviews</span>
+            </span>
+          </a>
+          <p class="lede">Haircuts, buzz cuts, head shaves and beard trims at 738 Bank Street, in the heart of The Glebe, Ottawa.</p>
+          <div class="hero-actions">
+            <a class="btn btn-brass" href="tel:+16134060705"><svg aria-hidden="true"><use href="#i-phone"/></svg>Tap to call</a>
+            <a class="btn btn-ghost" href="#prices">See prices</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-foot">
+        <span>738 Bank St · Ottawa, ON</span>
+        <span class="scroll-cue" aria-hidden="true"><i></i>Scroll</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Haircut</span><span>Buzz Cut</span><span>Head Shave</span><span>Beard Trim</span><span>The Glebe, Ottawa</span><span>738 Bank Street</span>
+      <span>Haircut</span><span>Buzz Cut</span><span>Head Shave</span><span>Beard Trim</span><span>The Glebe, Ottawa</span><span>738 Bank Street</span>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section class="section intro" id="shop" aria-labelledby="shop-title">
+    <div class="wrap intro-grid">
+      <div>
+        <p class="eyebrow reveal" style="color:var(--oxblood)">The Shop</p>
+        <h2 id="shop-title" class="sr-only">About Glebe Barber Shop</h2>
+        <p class="intro-statement reveal" style="--d:.1s;margin-top:1.75rem">An <em>independent</em> barbershop on Bank Street, serving The Glebe with the classics, done properly, at <em>honest, published prices.</em></p>
+      </div>
+      <div class="pillars">
+        <div class="pillar reveal" style="--d:.05s">
+          <span class="pillar-num">i.</span>
+          <div><h3>Independent</h3><p>A neighbourhood shop in The Glebe, not a chain.</p></div>
+        </div>
+        <div class="pillar reveal" style="--d:.15s">
+          <span class="pillar-num">ii.</span>
+          <div><h3>Classic services</h3><p>Haircut, buzz cut, head shave and beard trim.</p></div>
+        </div>
+        <div class="pillar reveal" style="--d:.25s">
+          <span class="pillar-num">iii.</span>
+          <div><h3>Clear prices</h3><p>Every price listed up front, below.</p></div>
+        </div>
+        <div class="pillar reveal" style="--d:.35s">
+          <span class="pillar-num">iv.</span>
+          <div><h3>Well reviewed</h3><p>4.8 stars from 483 Google reviews.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICES -->
+  <section class="section prices" id="prices" aria-labelledby="prices-title">
+    <svg class="prices-art" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--brass)"><use href="#i-scissors"/></svg>
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow reveal" style="color:var(--brass)">Price list</p>
+          <h2 id="prices-title" class="reveal" style="--d:.1s;margin-top:1.5rem">The <em>menu.</em></h2>
+        </div>
+        <p class="lede reveal" style="--d:.2s">Four services, published prices. Call the shop with any questions.</p>
+      </div>
+
+      <ul class="price-list">
+        <li class="price-item reveal">
+          <span class="price-icon" aria-hidden="true"><svg><use href="#i-scissors"/></svg></span>
+          <span class="price-name">Haircut<span class="dots" aria-hidden="true"></span></span>
+          <span class="price-amt" aria-label="30 dollars"><sup>$</sup>30</span>
+        </li>
+        <li class="price-item reveal" style="--d:.08s">
+          <span class="price-icon" aria-hidden="true"><svg><use href="#i-clipper"/></svg></span>
+          <span class="price-name">Buzz Cut<span class="dots" aria-hidden="true"></span></span>
+          <span class="price-amt" aria-label="25 dollars"><sup>$</sup>25</span>
+        </li>
+        <li class="price-item reveal" style="--d:.16s">
+          <span class="price-icon" aria-hidden="true"><svg><use href="#i-razor"/></svg></span>
+          <span class="price-name">Head Shave<span class="dots" aria-hidden="true"></span></span>
+          <span class="price-amt" aria-label="45 dollars"><sup>$</sup>45</span>
+        </li>
+        <li class="price-item reveal" style="--d:.24s">
+          <span class="price-icon" aria-hidden="true"><svg><use href="#i-comb"/></svg></span>
+          <span class="price-name">Beard Trim<span class="dots" aria-hidden="true"></span></span>
+          <span class="price-amt" aria-label="15 dollars and 60 cents"><sup>$</sup>15<span class="cents">.60</span></span>
+        </li>
+      </ul>
+
+      <div class="price-note reveal">
+        <span>Prices in Canadian dollars.</span>
+        <a class="btn btn-brass" href="tel:+16134060705"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (613) 406-0705</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RATING -->
+  <section class="section rating" id="rating" aria-labelledby="rating-title">
+    <div class="wrap rating-grid">
+      <div class="reveal">
+        <p class="eyebrow" style="color:var(--oxblood);margin:0 0 2rem">Google rating</p>
+        <h2 id="rating-title" class="sr-only">Rated 4.8 out of 5 on Google</h2>
+        <div class="big-score" aria-hidden="true">4.8<span>/5</span></div>
+      </div>
+      <div class="rating-copy reveal" style="--d:.15s">
+        <div class="rating-stars" style="color:var(--brass)" aria-hidden="true">
+          <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+        </div>
+        <p class="count">Rated <strong>4.8 stars</strong> from <strong>483</strong> Google reviews.</p>
+        <div class="meter" aria-hidden="true"><i></i></div>
+        <div class="meter-label" aria-hidden="true"><span>0</span><span>4.8 of 5</span></div>
+        <p style="margin-top:2rem">Ratings as shown on the shop's Google listing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="section visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow reveal" style="color:var(--oxblood)">Visit</p>
+          <h2 id="visit-title" class="reveal" style="--d:.1s;margin-top:1.5rem">Find us on <em style="color:var(--oxblood)">Bank&nbsp;Street.</em></h2>
+        </div>
+        <p class="lede reveal" style="--d:.2s">In The Glebe, Ottawa. Give the shop a call before you head over.</p>
+      </div>
+
+      <div class="visit-grid">
+        <div class="visit-card reveal">
+          <svg width="56" height="56" style="color:var(--brass)" aria-hidden="true"><use href="#mark"/></svg>
+          <h3>Glebe Barber Shop</h3>
+          <address>738 Bank Street<br>The Glebe, Ottawa, Ontario</address>
+          <a class="phone-big" href="tel:+16134060705">(613) 406-0705</a>
+          <div class="visit-actions">
+            <a class="btn btn-brass" href="tel:+16134060705"><svg aria-hidden="true"><use href="#i-phone"/></svg>Tap to call</a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Glebe+Barber+Shop+738+Bank+Street+Ottawa" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Directions</a>
+          </div>
+        </div>
+
+        <div class="map reveal" style="--d:.12s" role="img" aria-label="Stylised illustration marking 738 Bank Street">
+          <svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="600" height="460" fill="#ebe4d6"/>
+            <g stroke="#14201b" stroke-opacity=".07" stroke-width="1">
+              <path d="M0 40h600M0 100h600M0 160h600M0 220h600M0 280h600M0 340h600M0 400h600"/>
+              <path d="M60 0v460M140 0v460M220 0v460M380 0v460M460 0v460M540 0v460"/>
+            </g>
+            <g fill="#14201b" fill-opacity=".05">
+              <rect x="70" y="50" width="60" height="40" rx="4"/><rect x="150" y="50" width="60" height="40" rx="4"/>
+              <rect x="70" y="170" width="60" height="40" rx="4"/><rect x="390" y="110" width="60" height="40" rx="4"/>
+              <rect x="470" y="230" width="60" height="40" rx="4"/><rect x="390" y="350" width="60" height="40" rx="4"/>
+              <rect x="150" y="290" width="60" height="40" rx="4"/><rect x="470" y="50" width="60" height="40" rx="4"/>
+            </g>
+            <!-- main street -->
+            <path d="M300 -10V470" stroke="#14201b" stroke-width="28" stroke-opacity=".9"/>
+            <path d="M300 -10V470" stroke="#c9a46a" stroke-width="1.5" stroke-dasharray="10 12"/>
+            <text x="318" y="80" font-family="Manrope, sans-serif" font-size="11" letter-spacing="4" fill="#14201b" fill-opacity=".55" transform="rotate(90 318 80)">BANK STREET</text>
+            <g transform="translate(300 230)">
+              <circle r="22" fill="#7a2e2a" class="pin-pulse"/>
+              <circle r="22" fill="#7a2e2a" stroke="#f4efe6" stroke-width="3"/>
+              <text y="7" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="20" fill="#f4efe6">G</text>
+            </g>
+            <g transform="translate(332 212)">
+              <rect width="150" height="38" rx="19" fill="#14201b"/>
+              <text x="75" y="24" text-anchor="middle" font-family="Manrope, sans-serif" font-weight="600" font-size="12" fill="#f4efe6">738 Bank Street</text>
+            </g>
+          </svg>
+          <div class="map-label"><span>The Glebe · Ottawa</span><span>Illustration, not to scale</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta" aria-labelledby="cta-title">
+    <svg class="cta-art" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+      <defs><pattern id="cta-stripe" width="60" height="120" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><rect width="22" height="120" fill="#f4efe6"/></pattern></defs>
+      <rect width="1200" height="120" fill="url(#cta-stripe)"/>
+    </svg>
+    <div class="wrap" style="position:relative">
+      <p class="eyebrow reveal">738 Bank Street · Ottawa</p>
+      <h2 id="cta-title" class="reveal" style="--d:.1s">Due for a <em>cut?</em></h2>
+      <a class="btn btn-brass reveal" style="--d:.2s" href="tel:+16134060705"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (613) 406-0705</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Glebe Barber Shop</p>
+        <p style="margin-top:.75rem">Independent barbershop in The Glebe, Ottawa.</p>
+      </div>
+      <div>
+        <h4>Address</h4>
+        <p>738 Bank Street<br>Ottawa, Ontario</p>
+      </div>
+      <div>
+        <h4>Phone</h4>
+        <p><a href="tel:+16134060705">(613) 406-0705</a></p>
+      </div>
+      <div>
+        <h4>Google rating</h4>
+        <p>4.8 stars · 483 reviews</p>
+      </div>
+    </div>
+    <div class="footer-base">
+      <p style="margin:0">Concept website prepared for Glebe Barber Shop.</p>
+      <a href="#top" style="text-decoration:none">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<a class="btn btn-brass sticky-call" href="tel:+16134060705" aria-label="Tap to call Glebe Barber Shop at (613) 406-0705">
+  <svg aria-hidden="true"><use href="#i-phone"/></svg>Tap to call · (613) 406-0705
+</a>
+
+<script>
+(function(){
+  var body=document.body, header=document.querySelector('.site-header'), sticky=document.querySelector('.sticky-call'), hero=document.querySelector('.hero');
+  requestAnimationFrame(function(){requestAnimationFrame(function(){body.classList.add('loaded')})});
+
+  // Header + sticky call state (passive, rAF throttled: never blocks scrolling)
+  var ticking=false;
+  function onScroll(){
+    if(ticking) return; ticking=true;
+    requestAnimationFrame(function(){
+      var y=window.scrollY||window.pageYOffset;
+      header.classList.toggle('scrolled',y>40);
+      var nearEnd=(window.innerHeight+y)>=(document.documentElement.scrollHeight-220);
+      sticky.classList.toggle('show',y>hero.offsetHeight*.6&&!nearEnd);
+      ticking=false;
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+
+  // Scroll reveal via IntersectionObserver
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('is-in');io.unobserve(en.target);}
+    });
+  },{rootMargin:'0px 0px -8% 0px',threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
